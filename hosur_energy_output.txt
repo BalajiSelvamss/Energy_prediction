@@ -1,0 +1,6 @@
+
+City: hosur
+Prediction Type: Solar
+Maximum Power Output: 35.84 W
+Time of Maximum Output: 2024-09-28 06:00
+Peak Duration (hours): 9
